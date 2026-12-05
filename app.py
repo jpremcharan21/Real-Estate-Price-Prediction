@@ -25,11 +25,7 @@ BASE_DIR = Path(__file__).resolve().parent
 
 MODEL_PATH = BASE_DIR / "real_estate_model.pkl"
 
-DATASET_PATH = (
-    BASE_DIR / "dataset"
-    / "RealEstateDataset"
-    / "Real estate valuation data set.xlsx"
-)
+DATASET_PATH = BASE_DIR / "Real estate valuation data set.xlsx"
 
 METRICS_PATH = BASE_DIR / "model_metrics.pkl"
 
